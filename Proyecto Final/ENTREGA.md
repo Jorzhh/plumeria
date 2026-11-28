@@ -1,4 +1,4 @@
-# Entrega de la Práctica 07 · itch.io
+# Entrega del Proyecto Final · itch.io
 
 ## Checklist
 
@@ -7,9 +7,11 @@
 - [x] El juego se abre en el iframe de itch.io.
 - [ ] Backend PHP/MySQL desplegado en hosting HTTPS.
 - [ ] `/health` y llamada desde el iframe verificados; capturas de CORS.
-- [ ] Carpeta `Proyecto Final` en el repositorio existente `plumeria` y Release del ZIP.
+- [x] Carpeta `Proyecto Final` subida al repositorio existente `plumeria`.
+- [ ] Release de GitHub con el ZIP de producción (el workflow está preparado; falta crear y subir la etiqueta de versión).
 - [x] Portada preparada en `itch/cover-630x500.png` (630×500).
-- [ ] Subir portada, capturas actuales y GIF/video corto a la página de itch.io.
+- [x] Descripción, fuentes y créditos guardados en el borrador privado de itch.io.
+- [ ] Subir la portada preparada, capturas actuales y GIF/video corto a la página de itch.io.
 - [ ] Devlog publicado después de comprobar la versión final.
 - [ ] Prueba en celular y otro equipo.
 - [ ] Dos personas externas lo probaron; anotar observaciones reales.
@@ -27,7 +29,7 @@
 8. **Página:** explicar en 10 segundos globo, clima/suelo/biodiversidad y simulación; incluir fuentes, créditos, portada y capturas.
 9. **Móvil/pantalla completa:** el iframe tiene opción de fullscreen. Completar tras probar físicamente el sitio en un teléfono y ajustar si hace falta.
 10. **Prueba externa:** pendiente; registrar qué intentó hacer cada persona, dónde se atascó y qué cambio sugirió. No inventar participantes ni resultados.
-11. **Publicación repetible:** el workflow en `.github/workflows/release.yml` construye el ZIP al crear una etiqueta `v*` y lo adjunta a una Release de GitHub.
+11. **Publicación repetible:** el workflow `../.github/workflows/proyecto-final-release.yml` construye el ZIP al subir una etiqueta `proyecto-final-v*` y lo adjunta a una Release de GitHub. Butler podría añadirse después con un secreto de itch.io para automatizar también la carga a esa plataforma.
 12. **Comparación:** itch.io aporta una página de proyecto y marco HTML5; GitHub Pages/Netlify son cómodos para sitios estáticos; un servidor propio permite PHP/MySQL pero exige HTTPS, CORS y mantenimiento.
 
 ## Datos que faltan para entregar sin afirmar cosas no realizadas

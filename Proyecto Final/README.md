@@ -11,7 +11,7 @@ Proyecto académico basado en la Práctica 06. Publica un cliente web estático 
 - `database/`: esquema MySQL y datos de ejemplo.
 - `public/data/demo.json`: instantánea local de Open-Meteo, SoilGrids y GBIF.
 - `dist/`: build de producción para itch.io (generado).
-- `release/observatorio-global-cultivos-v1.0.0.zip`: ZIP de itch.io (generado).
+- `release/observatorio-global-cultivos-v1.0.1.zip`: ZIP de itch.io (generado; el nombre sigue la versión de `package.json`).
 
 ## Ejecutar en desarrollo
 
@@ -47,7 +47,7 @@ El frontend usa Vite con `base: './'`, Three.js y Chart.js instalados localmente
 npm run package:itch
 ```
 
-El archivo generado es `release/observatorio-global-cultivos-v1.0.0.zip`. Para cargar datos en vivo dentro de itch.io, configura primero el backend público y copia `.env.production.example` a `.env.production`. Sustituye la variable por la URL **HTTPS** de tu servidor:
+El archivo generado es `release/observatorio-global-cultivos-v1.0.1.zip` para la versión actual. Para cargar datos en vivo dentro de itch.io, configura primero el backend público y copia `.env.production.example` a `.env.production`. Sustituye la variable por la URL **HTTPS** de tu servidor:
 
 ```dotenv
 VITE_API_BASE=https://TU-SERVIDOR/api
@@ -89,12 +89,14 @@ La puntuación de idoneidad es heurística y sirve para comparar escenarios acad
 - [x] Build Vite con rutas relativas; el ZIP tiene `index.html` en la raíz.
 - [x] Modo demo con seis ubicaciones; al faltar `VITE_API_BASE`, muestra el aviso y conserva la exploración local.
 - [x] Código del backend FlightPHP, CORS, proxy de APIs y health check preparado.
-- [x] Página y créditos redactados en `itch/page-copy.md`; borrador de devlog en `itch/devlog-v1.0.md`.
+- [x] Página y créditos redactados en `itch/page-copy.md`; la descripción está guardada en el borrador privado de itch.io y el devlog v1.0.1 está preparado localmente.
 - [ ] Crear la cuenta/espacio del hosting, importar MySQL y desplegar el backend en HTTPS.
 - [ ] Ejecutar desde itch.io la prueba `fetch('https://TU-SERVIDOR/health')` y guardar evidencia de CORS.
 - [ ] Configurar la URL real del backend y volver a generar/subir el ZIP.
-- [ ] Subir la carpeta `Proyecto Final` al repositorio existente `plumeria` y crear una Release con el ZIP.
-- [ ] Añadir portada, capturas actuales y GIF/video; publicar el devlog.
+- [x] Subir la carpeta `Proyecto Final` al repositorio existente `plumeria`.
+- [ ] Crear una Release de GitHub con el ZIP (el workflow `../.github/workflows/proyecto-final-release.yml` espera la etiqueta `proyecto-final-v*`).
+- [x] Guardar la descripción, fuentes y créditos en el borrador de itch.io.
+- [ ] Subir la portada preparada, capturas actuales y GIF/video; publicar el devlog tras las pruebas finales.
 - [ ] Probar desde celular/otro equipo y documentar las sesiones de dos personas.
 - [ ] Elegir visibilidad final (pública o restringida); el proyecto permanece en borrador hasta la revisión.
 
@@ -112,5 +114,5 @@ Consulta [deploy/LEEME.md](deploy/LEEME.md) para preparar el hosting y [ENTREGA.
 8. **Página:** título claro, resumen de clima/suelo/biodiversidad, instrucciones de uso, fuentes y créditos. Falta añadir portada/capturas finales.
 9. **Móvil/pantalla completa:** los estilos incluyen reglas responsive y el iframe debe activar pantalla completa. Completa la respuesta después de probarlo en un teléfono.
 10. **Dos usuarios externos:** pendiente de realizar; anota qué entendieron, problemas y cambios propuestos.
-11. **Nuevas versiones:** automatizar build, generar ZIP y subir release con Butler desde GitHub Actions usando un secreto `BUTLER_API_KEY`.
+11. **Nuevas versiones:** el workflow de GitHub Actions construye el ZIP y lo adjunta a una Release de GitHub al subir una etiqueta `proyecto-final-v*`. Butler podría añadirse con un secreto `BUTLER_API_KEY` para cargar automáticamente ese build a itch.io.
 12. **itch.io vs. otras opciones:** itch.io simplifica la página y el iframe HTML5; GitHub Pages/Netlify ofrecen hosting estático con flujo de despliegue; un servidor propio permite PHP/MySQL pero requiere HTTPS, CORS y mantenimiento.
