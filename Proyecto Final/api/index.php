@@ -8,14 +8,26 @@
 
 require __DIR__ . '/vendor/autoload.php';
 
+// En producción, guarda config.local.php un nivel por encima del document root
+// para que las credenciales no sean accesibles desde la web. En local se pueden
+// seguir usando variables de entorno.
+$localConfigPath = dirname(__DIR__) . '/config.local.php';
+$localConfig = is_file($localConfigPath) ? require $localConfigPath : [];
+if (!is_array($localConfig)) $localConfig = [];
+$configValue = static function (string $key, string $fallback = '') use ($localConfig): string {
+    $environmentValue = getenv($key);
+    if ($environmentValue !== false && $environmentValue !== '') return $environmentValue;
+    return (string) ($localConfig[$key] ?? $fallback);
+};
+
 // ============================================================
 // CONFIGURACIÓN DE BASE DE DATOS
 // ============================================================
-$dbHost = getenv('DB_HOST') ?: 'localhost';
-$dbName = getenv('DB_NAME') ?: 'practica06_geovisualizacion';
-$dbPort = getenv('DB_PORT') ?: '3306';
-$dbUser = getenv('DB_USER') ?: 'root';
-$dbPass = getenv('DB_PASSWORD') ?: '';
+$dbHost = $configValue('DB_HOST', 'localhost');
+$dbName = $configValue('DB_NAME', 'practica06_geovisualizacion');
+$dbPort = $configValue('DB_PORT', '3306');
+$dbUser = $configValue('DB_USER', 'root');
+$dbPass = $configValue('DB_PASSWORD');
 $dbDsn = "mysql:host=$dbHost;port=$dbPort;dbname=$dbName;charset=utf8mb4";
 
 Flight::register('db', PDO::class, [
@@ -31,7 +43,7 @@ Flight::register('db', PDO::class, [
 
 // ============================================================
 // CORS: desarrollo local y subdominios permitidos de itch.io.
-Flight::before('start', function () {
+Flight::before('start', function () use ($configValue) {
     $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
     $localOrigins = [
         'http://localhost:5173',
@@ -42,7 +54,7 @@ Flight::before('start', function () {
     $allowed = in_array($origin, $localOrigins, true)
         || preg_match('~^https://([a-z0-9-]+\.)*(itch\.zone|hwcdn\.net|itch\.io)$~i', $origin) === 1;
 
-    $configuredOrigins = array_filter(array_map('trim', explode(',', getenv('CORS_ALLOWED_ORIGINS') ?: '')));
+    $configuredOrigins = array_filter(array_map('trim', explode(',', $configValue('CORS_ALLOWED_ORIGINS'))));
     if (in_array($origin, $configuredOrigins, true)) $allowed = true;
 
     if ($origin !== '' && $allowed) {

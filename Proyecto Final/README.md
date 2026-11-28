@@ -59,12 +59,7 @@ En itch.io: crea una página de tipo **HTML**, carga el ZIP, deja el proyecto co
 
 ## Desplegar la API PHP
 
-La carpeta `api/` debe quedar en un hosting con PHP 8.x, MySQL/MariaDB, cURL saliente y HTTPS. El document root del backend debe apuntar a `api/` para que `/health` y `/api/*` lleguen a FlightPHP. `api/.htaccess` fuerza HTTPS y envía las rutas al front controller. En el hosting configura estas variables de entorno (no las publiques en GitHub):
-
-- `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`
-- `CORS_ALLOWED_ORIGINS`: lista exacta de orígenes adicionales separados por coma, si tu proveedor usa un dominio propio
-
-Importa `database/schema.sql` y `database/seed.sql` en la base del hosting. El código permite desarrollo local y los dominios HTTPS de itch.io (`itch.zone`, `hwcdn.net`, `itch.io`).
+La carpeta `api/` necesita PHP 8.x, MySQL/MariaDB, cURL saliente y HTTPS. La guía [deploy/LEEME.md](deploy/LEEME.md) prepara el despliegue en Alwaysdata y detalla cómo mantener `config.local.php` fuera de la raíz web. No uses InfinityFree gratuito para esta API: su protección puede bloquear solicitudes REST. Importa `database/schema.sql` y luego `database/seed.sql`; el código permite localhost y los dominios HTTPS de itch.io (`itch.zone`, `hwcdn.net`, `itch.io`).
 
 Comprueba el backend directamente:
 

@@ -1,32 +1,51 @@
-# Preparar el backend PHP/MySQL para hosting
+# Desplegar el backend PHP/MySQL
 
-El cliente HTML5 ya está en itch.io y funciona en modo demo. Para activar datos en vivo hace falta una cuenta de hosting con HTTPS, PHP 8.x, MySQL/MariaDB y cURL saliente. La práctica menciona InfinityFree como opción inicial; la cuenta y sus datos de acceso deben ser de la estudiante.
+La página de itch.io ya ejecuta el cliente en modo demo. Para activar la API hace falta un servidor accesible por HTTPS con PHP 8.x, PDO MySQL y cURL. **InfinityFree gratuito no sirve para esta API:** su sistema de seguridad puede bloquear las llamadas REST programáticas que el iframe necesita. Para una prueba académica sin fines comerciales, esta guía usa Alwaysdata Free, sujeto a sus límites y políticas actuales.
 
-## Archivos que se subirán
+## 1. Crear el hosting y la base
 
-- `api/index.php`, `api/geo-routes.php`, `api/.htaccess` y `api/vendor/` al directorio web del subdominio del backend.
-- `database/schema.sql` y luego `database/seed.sql` se importan en la base creada desde el panel del hosting.
-- No subas `.env`, `config.local.php`, contraseñas ni archivos de tu computadora a GitHub.
+1. Abre [Alwaysdata](https://www.alwaysdata.com/en/) y crea una cuenta con tu correo. La cuenta y su contraseña son privadas; no las compartas en el chat ni las pongas en GitHub.
+2. En el panel, crea un sitio con dirección `NOMBRE-DE-CUENTA.alwaysdata.net`, tipo **PHP**, raíz del sitio apuntando a la carpeta `api` que subirás. Activa la redirección HTTPS.
+3. En **Databases / MySQL**, crea una base y un usuario. Anota los datos temporalmente en un lugar privado. El host MySQL tiene formato `mysql-NOMBRE-DE-CUENTA.alwaysdata.net` y el puerto es `3306`.
+4. Importa `database/schema.sql` y luego `database/seed.sql` en esa base, usando phpMyAdmin.
 
-## Configuración después de crear la cuenta
+## 2. Subir API y guardar credenciales fuera del sitio público
 
-1. Crea un sitio/subdominio con certificado HTTPS activo y una base MySQL.
-2. Importa `database/schema.sql` y después `database/seed.sql` en esa base.
-3. Configura en el panel del host las variables `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` y `CORS_ALLOWED_ORIGINS` si el proveedor lo permite. Si el panel no permite variables PHP, no pongas contraseñas en archivos versionados: habrá que adaptar la configuración al método privado que ofrezca ese host.
-4. Sube el contenido de `api/` al directorio del subdominio, incluyendo `vendor/` y `.htaccess`. Protege archivos ocultos y desactiva el listado de directorios.
-5. Abre `https://TU-SUBDOMINIO/health`. El resultado esperado es HTTP 200 con `status: ok` y `database: connected`.
-6. En la app de itch.io, abre las herramientas de desarrollador y ejecuta `fetch('https://TU-SUBDOMINIO/health').then(r => r.json()).then(console.log)`. Guarda una captura de la respuesta y otra de la consola sin errores CORS.
-7. Solo después de validar la API, crea `.env.production` desde `.env.production.example`, cambia `VITE_API_BASE` a `https://TU-SUBDOMINIO/api`, corre `npm run package:itch` y sube el nuevo ZIP.
+En el almacenamiento de la cuenta crea una carpeta `api` y configúrala como raíz web del sitio. Sube **el contenido** de la carpeta local `api/` ahí, incluyendo `vendor/`, `.htaccess` e `index.php`. Guarda `config.local.php` en la carpeta padre de `api` (no dentro de la raíz web):
 
-## CORS
+```php
+<?php
+return [
+    'DB_HOST' => 'mysql-NOMBRE-DE-CUENTA.alwaysdata.net',
+    'DB_PORT' => '3306',
+    'DB_NAME' => 'NOMBRE_REAL_DE_LA_BASE',
+    'DB_USER' => 'NOMBRE_REAL_DEL_USUARIO',
+    'DB_PASSWORD' => 'CONTRASENA_REAL',
+    'CORS_ALLOWED_ORIGINS' => '',
+];
+```
 
-El backend contesta OPTIONS y limita los orígenes a localhost de desarrollo y dominios HTTPS de itch.io (`itch.zone`, `hwcdn.net`, `itch.io`). Si tu hosting usa una URL propia para abrir el juego, añade su origen exacto a `CORS_ALLOWED_ORIGINS`, separado por comas. No uses `*` con credenciales.
+El código busca `config.local.php` un nivel encima de la raíz pública. Confirma que la ruta del sitio sea solo la carpeta `api`, de modo que el archivo quede fuera del directorio servido. Nunca uses contraseñas de ejemplo ni subas ese archivo al repositorio.
 
-## Evidencia que debes guardar
+## 3. Verificar el servicio
 
-- URL del hosting y endpoint `/health` funcionando en HTTPS.
-- Resultado de la llamada fetch iniciada desde el juego dentro de itch.io.
-- Captura de consola sin errores CORS o mixed content.
-- Nombre del proveedor y limitaciones que observes (cuotas, suspensión, anti-bots, DB).
+1. Abre `https://NOMBRE-DE-CUENTA.alwaysdata.net/health`. Debe responder HTTP 200 con `status: ok` y `database: connected`.
+2. Comprueba también `https://NOMBRE-DE-CUENTA.alwaysdata.net/api/especies`; debe devolver JSON con las especies.
+3. En el juego dentro de itch.io abre la consola y ejecuta:
 
-La cuenta aún no se ha creado y no hay una URL real de servidor; por eso la prueba HTTPS/CORS y la URL pública no se pueden afirmar como completadas.
+```js
+fetch('https://NOMBRE-DE-CUENTA.alwaysdata.net/health').then(r => r.json()).then(console.log)
+```
+
+Debe mostrar JSON sin error de CORS. El backend ya permite orígenes HTTPS de itch.io (`itch.zone`, `hwcdn.net`, `itch.io`) y responde OPTIONS.
+
+## 4. Conectar el cliente
+
+Solo cuando los dos endpoints anteriores funcionen:
+
+1. Copia `.env.production.example` como `.env.production` en la raíz del proyecto.
+2. Reemplaza su valor por `VITE_API_BASE=https://NOMBRE-DE-CUENTA.alwaysdata.net/api`.
+3. Ejecuta `npm run package:itch` y sube el ZIP generado a itch.io. No pongas credenciales de base de datos en `.env.production`; ese valor se incorpora al cliente público.
+4. Guarda una captura del endpoint `/health`, otra de la prueba desde itch.io y la consola sin errores CORS/mixed content.
+
+La cuenta de hosting todavía debe crearse y configurarse con los datos reales de la estudiante. Hasta verificar las respuestas, la API no se debe marcar como desplegada.
