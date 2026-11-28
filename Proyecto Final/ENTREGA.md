@@ -8,7 +8,7 @@
 - [ ] Backend PHP/MySQL desplegado en hosting HTTPS.
 - [ ] `/health` y llamada desde el iframe verificados; capturas de CORS.
 - [x] Carpeta `Proyecto Final` subida al repositorio existente `plumeria`.
-- [ ] Release de GitHub con el ZIP de producción (el workflow está preparado; falta crear y subir la etiqueta de versión).
+- [x] Release de GitHub creada con el ZIP de producción: https://github.com/Jorzhh/plumeria/releases/tag/proyecto-final-v1.0.1.
 - [x] Portada preparada en `itch/cover-630x500.png` (630×500).
 - [x] Descripción, fuentes y créditos guardados en el borrador privado de itch.io.
 - [ ] Subir la portada preparada, capturas actuales y GIF/video corto a la página de itch.io.

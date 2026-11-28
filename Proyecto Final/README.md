@@ -94,7 +94,7 @@ La puntuación de idoneidad es heurística y sirve para comparar escenarios acad
 - [ ] Ejecutar desde itch.io la prueba `fetch('https://TU-SERVIDOR/health')` y guardar evidencia de CORS.
 - [ ] Configurar la URL real del backend y volver a generar/subir el ZIP.
 - [x] Subir la carpeta `Proyecto Final` al repositorio existente `plumeria`.
-- [ ] Crear una Release de GitHub con el ZIP (el workflow `../.github/workflows/proyecto-final-release.yml` espera la etiqueta `proyecto-final-v*`).
+- [x] Release de GitHub creada por el workflow `../.github/workflows/proyecto-final-release.yml`: https://github.com/Jorzhh/plumeria/releases/tag/proyecto-final-v1.0.1.
 - [x] Guardar la descripción, fuentes y créditos en el borrador de itch.io.
 - [ ] Subir la portada preparada, capturas actuales y GIF/video; publicar el devlog tras las pruebas finales.
 - [ ] Probar desde celular/otro equipo y documentar las sesiones de dos personas.
@@ -114,5 +114,5 @@ Consulta [deploy/LEEME.md](deploy/LEEME.md) para preparar el hosting y [ENTREGA.
 8. **Página:** título claro, resumen de clima/suelo/biodiversidad, instrucciones de uso, fuentes y créditos. Falta añadir portada/capturas finales.
 9. **Móvil/pantalla completa:** los estilos incluyen reglas responsive y el iframe debe activar pantalla completa. Completa la respuesta después de probarlo en un teléfono.
 10. **Dos usuarios externos:** pendiente de realizar; anota qué entendieron, problemas y cambios propuestos.
-11. **Nuevas versiones:** el workflow de GitHub Actions construye el ZIP y lo adjunta a una Release de GitHub al subir una etiqueta `proyecto-final-v*`. Butler podría añadirse con un secreto `BUTLER_API_KEY` para cargar automáticamente ese build a itch.io.
+11. **Nuevas versiones:** ya quedó automatizada la construcción del ZIP y su publicación en GitHub Releases al subir etiquetas `proyecto-final-v*`. Butler podría añadirse con un secreto `BUTLER_API_KEY` para cargar automáticamente ese build a itch.io.
 12. **itch.io vs. otras opciones:** itch.io simplifica la página y el iframe HTML5; GitHub Pages/Netlify ofrecen hosting estático con flujo de despliegue; un servidor propio permite PHP/MySQL pero requiere HTTPS, CORS y mantenimiento.
