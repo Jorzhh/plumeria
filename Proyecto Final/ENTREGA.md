@@ -11,7 +11,8 @@
 - [x] Release de GitHub creada con el ZIP de producción: https://github.com/Jorzhh/plumeria/releases/tag/proyecto-final-v1.0.1.
 - [x] Portada preparada en `itch/cover-630x500.png` (630×500).
 - [x] Descripción, fuentes y créditos guardados en el borrador privado de itch.io.
-- [ ] Subir la portada preparada, capturas actuales y GIF/video corto a la página de itch.io.
+- [x] Subir la portada preparada a itch.io; queda guardada en el borrador.
+- [ ] Añadir capturas actuales y GIF/video corto a la página de itch.io.
 - [ ] Devlog publicado después de comprobar la versión final.
 - [ ] Prueba en celular y otro equipo.
 - [ ] Dos personas externas lo probaron; anotar observaciones reales.

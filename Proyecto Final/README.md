@@ -96,7 +96,8 @@ La puntuación de idoneidad es heurística y sirve para comparar escenarios acad
 - [x] Subir la carpeta `Proyecto Final` al repositorio existente `plumeria`.
 - [x] Release de GitHub creada por el workflow `../.github/workflows/proyecto-final-release.yml`: https://github.com/Jorzhh/plumeria/releases/tag/proyecto-final-v1.0.1.
 - [x] Guardar la descripción, fuentes y créditos en el borrador de itch.io.
-- [ ] Subir la portada preparada, capturas actuales y GIF/video; publicar el devlog tras las pruebas finales.
+- [x] Portada preparada subida y guardada en el borrador privado de itch.io.
+- [ ] Añadir capturas actuales y GIF/video; publicar el devlog tras las pruebas finales.
 - [ ] Probar desde celular/otro equipo y documentar las sesiones de dos personas.
 - [ ] Elegir visibilidad final (pública o restringida); el proyecto permanece en borrador hasta la revisión.
 
