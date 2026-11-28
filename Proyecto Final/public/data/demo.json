@@ -1,0 +1,1493 @@
+﻿{
+    "schema_version":  1,
+    "generado_en":  "2026-11-27T23:12:41.1239483Z",
+    "aviso":  "Datos precargados de referencia para el modo demo; son instantaneas y no sustituyen consultas en vivo ni mediciones de parcela.",
+    "fuentes":  [
+                    "Open-Meteo Forecast API",
+                    "Open-Meteo Historical Weather API",
+                    "ISRIC SoilGrids v2.0",
+                    "GBIF Species API",
+                    "GBIF Occurrence API"
+                ],
+    "especies":  [
+                     {
+                         "id":  5,
+                         "nombre_comun":  "Plumeria",
+                         "nombre_cientifico":  "Plumeria rubra",
+                         "tipo":  "arborea",
+                         "temp_optima":  27,
+                         "temp_min":  15,
+                         "temp_max":  38,
+                         "luz_optima":  1000,
+                         "luz_min":  300,
+                         "luz_max":  2200,
+                         "agua_optima":  40,
+                         "agua_min":  20,
+                         "agua_max":  60,
+                         "nutrientes_opt":  60,
+                         "co2_optimo":  400,
+                         "tasa_r":  0.12,
+                         "capacidad_k":  150,
+                         "dias_madurez":  120,
+                         "biomasa_max":  1200,
+                         "color_tallo":  "#365e38",
+                         "color_hoja":  "#88d424",
+                         "color_flor":  "#fffcf7",
+                         "descripcion":  "Arbol tropical ornamental con flores fragantes de 5 petalos. Especie nativa mesoamericana."
+                     },
+                     {
+                         "id":  1,
+                         "nombre_comun":  "Maiz",
+                         "nombre_cientifico":  "Zea mays",
+                         "tipo":  "herbacea",
+                         "temp_optima":  28,
+                         "temp_min":  10,
+                         "temp_max":  40,
+                         "luz_optima":  1000,
+                         "luz_min":  300,
+                         "luz_max":  2200,
+                         "agua_optima":  55,
+                         "agua_min":  30,
+                         "agua_max":  75,
+                         "nutrientes_opt":  75,
+                         "co2_optimo":  400,
+                         "tasa_r":  0.18,
+                         "capacidad_k":  120,
+                         "dias_madurez":  120,
+                         "biomasa_max":  800,
+                         "color_tallo":  "#3d6b28",
+                         "color_hoja":  "#5cb31a",
+                         "color_flor":  "#f5e642",
+                         "descripcion":  "Cereal de alto rendimiento originario de Mesoamerica."
+                     },
+                     {
+                         "id":  2,
+                         "nombre_comun":  "Frijol",
+                         "nombre_cientifico":  "Phaseolus vulgaris",
+                         "tipo":  "herbacea",
+                         "temp_optima":  24,
+                         "temp_min":  12,
+                         "temp_max":  35,
+                         "luz_optima":  700,
+                         "luz_min":  200,
+                         "luz_max":  1800,
+                         "agua_optima":  50,
+                         "agua_min":  35,
+                         "agua_max":  70,
+                         "nutrientes_opt":  65,
+                         "co2_optimo":  380,
+                         "tasa_r":  0.14,
+                         "capacidad_k":  80,
+                         "dias_madurez":  85,
+                         "biomasa_max":  350,
+                         "color_tallo":  "#2d5a1e",
+                         "color_hoja":  "#3d8b2f",
+                         "color_flor":  "#ffffff",
+                         "descripcion":  "Leguminosa con fijacion biologica de nitrogeno en el suelo."
+                     },
+                     {
+                         "id":  3,
+                         "nombre_comun":  "Tomate",
+                         "nombre_cientifico":  "Solanum lycopersicum",
+                         "tipo":  "herbacea",
+                         "temp_optima":  26,
+                         "temp_min":  13,
+                         "temp_max":  38,
+                         "luz_optima":  850,
+                         "luz_min":  250,
+                         "luz_max":  2000,
+                         "agua_optima":  60,
+                         "agua_min":  40,
+                         "agua_max":  80,
+                         "nutrientes_opt":  70,
+                         "co2_optimo":  400,
+                         "tasa_r":  0.16,
+                         "capacidad_k":  110,
+                         "dias_madurez":  100,
+                         "biomasa_max":  600,
+                         "color_tallo":  "#2e6b18",
+                         "color_hoja":  "#4caf50",
+                         "color_flor":  "#ffd700",
+                         "descripcion":  "Hortaliza de fruto rojo ampliamente cultivada."
+                     },
+                     {
+                         "id":  4,
+                         "nombre_comun":  "Arabidopsis",
+                         "nombre_cientifico":  "Arabidopsis thaliana",
+                         "tipo":  "herbacea",
+                         "temp_optima":  22,
+                         "temp_min":  8,
+                         "temp_max":  30,
+                         "luz_optima":  500,
+                         "luz_min":  100,
+                         "luz_max":  1200,
+                         "agua_optima":  45,
+                         "agua_min":  25,
+                         "agua_max":  65,
+                         "nutrientes_opt":  60,
+                         "co2_optimo":  400,
+                         "tasa_r":  0.2,
+                         "capacidad_k":  30,
+                         "dias_madurez":  45,
+                         "biomasa_max":  50,
+                         "color_tallo":  "#3a7a3a",
+                         "color_hoja":  "#7cc87c",
+                         "color_flor":  "#eeeeee",
+                         "descripcion":  "Planta modelo con genoma completamente mapeado."
+                     }
+                 ],
+    "ubicaciones":  [
+                        {
+                            "id":  "jutiapa",
+                            "nombre":  "Jutiapa",
+                            "pais":  "Guatemala",
+                            "lat":  14.291,
+                            "lon":  -89.895,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  23.1,
+                                                           "humedad_relativa_pct":  55,
+                                                           "precipitacion_mm":  0.00,
+                                                           "viento_kmh":  22.6,
+                                                           "hora":  "2026-11-27T17:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  23.45,
+                                          "precipitacion_total_mm":  872.2,
+                                          "radiacion_media_mj_m2_dia":  22.51,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  14.291,
+                                                              "lon":  -89.895
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  null,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  null,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  28,
+                                                "puntos":  [
+                                                               {
+                                                                   "lat":  14.33111,
+                                                                   "lon":  -89.55278,
+                                                                   "fecha":  "2023-05-08",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.958002,
+                                                                   "lon":  -89.962875,
+                                                                   "fecha":  "2023-05-19T15:00:33",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.758049,
+                                                                   "lon":  -89.532558,
+                                                                   "fecha":  "2023-11-18T19:58:33Z",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.33124,
+                                                                   "lon":  -89.55275,
+                                                                   "fecha":  "2022-09-28",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.36183,
+                                                                   "lon":  -89.40036,
+                                                                   "fecha":  "2021-09-21",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.86498,
+                                                                   "lon":  -89.78951,
+                                                                   "fecha":  "2019-06-13",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.904816,
+                                                                   "lon":  -89.814951,
+                                                                   "fecha":  "2019-06-16T06:41",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.37361,
+                                                                   "lon":  -89.39117,
+                                                                   "fecha":  "2016-11-08",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.91944,
+                                                                   "lon":  -89.78361,
+                                                                   "fecha":  "2003-03-10",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.91944,
+                                                                   "lon":  -89.78361,
+                                                                   "fecha":  "2003-04-03",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.91194,
+                                                                   "lon":  -89.93111,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.914167,
+                                                                   "lon":  -89.783611,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.85083,
+                                                                   "lon":  -89.51888,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.85083,
+                                                                   "lon":  -89.51888,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.87583,
+                                                                   "lon":  -89.9733,
+                                                                   "fecha":  "2003-05-08",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.92222,
+                                                                   "lon":  -89.82222,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.85083,
+                                                                   "lon":  -89.51889,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.911944,
+                                                                   "lon":  -89.931111,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.914167,
+                                                                   "lon":  -89.783611,
+                                                                   "fecha":  "2003-05-06",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.875833,
+                                                                   "lon":  -89.973333,
+                                                                   "fecha":  "2003-05-08",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.91194,
+                                                                   "lon":  -89.9311,
+                                                                   "fecha":  "2003-07-07",
+                                                                   "pais":  "Guatemala"
+                                                               },
+                                                               {
+                                                                   "lat":  14.41666,
+                                                                   "lon":  -89.35,
+                                                                   "fecha":  "2002-03-15",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.41667,
+                                                                   "lon":  -89.35,
+                                                                   "fecha":  "2002-03-15",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.083,
+                                                                   "lon":  -89.433,
+                                                                   "fecha":  "2002-04-30",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.41666,
+                                                                   "lon":  -89.35,
+                                                                   "fecha":  "2001-09-20",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.41667,
+                                                                   "lon":  -89.35,
+                                                                   "fecha":  "2001-09-20",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.30978,
+                                                                   "lon":  -89.142,
+                                                                   "fecha":  "2001-11-29",
+                                                                   "pais":  "El Salvador"
+                                                               },
+                                                               {
+                                                                   "lat":  14.17117,
+                                                                   "lon":  -89.06167,
+                                                                   "fecha":  "2001-11-29",
+                                                                   "pais":  "El Salvador"
+                                                               }
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Jutiapa",
+                                          "pais":  "Guatemala",
+                                          "display_name":  "Jutiapa, Guatemala",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        },
+                        {
+                            "id":  "cordoba",
+                            "nombre":  "Cordoba",
+                            "pais":  "Espana",
+                            "lat":  37.888,
+                            "lon":  -4.779,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  7.9,
+                                                           "humedad_relativa_pct":  95,
+                                                           "precipitacion_mm":  0.00,
+                                                           "viento_kmh":  2.3,
+                                                           "hora":  "2026-11-28T00:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  18.87,
+                                          "precipitacion_total_mm":  683.4,
+                                          "radiacion_media_mj_m2_dia":  18.12,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  37.888,
+                                                              "lon":  -4.779
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  null,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  null,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  0,
+                                                "puntos":  [
+
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Cordoba",
+                                          "pais":  "Espana",
+                                          "display_name":  "Cordoba, Espana",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        },
+                        {
+                            "id":  "oaxaca",
+                            "nombre":  "Oaxaca de Juarez",
+                            "pais":  "Mexico",
+                            "lat":  17.073,
+                            "lon":  -96.726,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  21.6,
+                                                           "humedad_relativa_pct":  51,
+                                                           "precipitacion_mm":  0.00,
+                                                           "viento_kmh":  4.3,
+                                                           "hora":  "2026-11-27T17:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  19.83,
+                                          "precipitacion_total_mm":  815.6,
+                                          "radiacion_media_mj_m2_dia":  22.53,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  17.073,
+                                                              "lon":  -96.726
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  null,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  null,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  112,
+                                                "puntos":  [
+                                                               {
+                                                                   "lat":  17.069619,
+                                                                   "lon":  -96.723656,
+                                                                   "fecha":  "2026-01-28T11:28:27",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.03717,
+                                                                   "lon":  -96.516267,
+                                                                   "fecha":  "2026-01-13T18:26:44",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.814567,
+                                                                   "lon":  -96.96171,
+                                                                   "fecha":  "2026-03-26T08:28:31",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.067022,
+                                                                   "lon":  -96.722506,
+                                                                   "fecha":  "2026-04-08T16:17:32",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.068097,
+                                                                   "lon":  -96.679803,
+                                                                   "fecha":  "2026-04-25T15:22:27",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.044064,
+                                                                   "lon":  -96.768933,
+                                                                   "fecha":  "2026-05-02T14:47:55",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.073178,
+                                                                   "lon":  -96.726589,
+                                                                   "fecha":  "2026-06-06T13:17:12",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.056122,
+                                                                   "lon":  -96.724981,
+                                                                   "fecha":  "2026-06-09T13:24:45",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.056142,
+                                                                   "lon":  -96.725058,
+                                                                   "fecha":  "2026-06-08T08:43:57",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.316597,
+                                                                   "lon":  -96.442597,
+                                                                   "fecha":  "2026-08-04T07:46:26",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.060859,
+                                                                   "lon":  -96.713934,
+                                                                   "fecha":  "2026-08-30T12:14:57",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.072931,
+                                                                   "lon":  -96.715363,
+                                                                   "fecha":  "2026-09-07T18:06:29",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.025347,
+                                                                   "lon":  -96.521605,
+                                                                   "fecha":  "2025-07-26T13:16:20",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.155067,
+                                                                   "lon":  -96.657634,
+                                                                   "fecha":  "2023-02-28T10:55:17",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.183588,
+                                                                   "lon":  -96.690771,
+                                                                   "fecha":  "2023-02-28T12:20:04",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.202116,
+                                                                   "lon":  -96.79782,
+                                                                   "fecha":  "2023-05-03T13:59:32",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.168438,
+                                                                   "lon":  -96.804512,
+                                                                   "fecha":  "2023-06-24T16:53:39",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.030156,
+                                                                   "lon":  -96.520726,
+                                                                   "fecha":  "2023-08-12T15:13",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.664581,
+                                                                   "lon":  -96.949369,
+                                                                   "fecha":  "2023-09-07T07:27",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.067404,
+                                                                   "lon":  -96.717133,
+                                                                   "fecha":  "2023-09-13T16:16:05Z",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.01595,
+                                                                   "lon":  -96.634767,
+                                                                   "fecha":  "2022-03-25T10:16:48",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.019857,
+                                                                   "lon":  -96.643851,
+                                                                   "fecha":  "2022-04-02T08:44",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.790261,
+                                                                   "lon":  -96.943796,
+                                                                   "fecha":  "2022-04-30T17:43",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.789841,
+                                                                   "lon":  -96.944061,
+                                                                   "fecha":  "2022-04-30T18:21",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.015469,
+                                                                   "lon":  -96.523858,
+                                                                   "fecha":  "2022-04-07T15:12:18.986Z",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066689,
+                                                                   "lon":  -96.722762,
+                                                                   "fecha":  "2022-07-09",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.185298,
+                                                                   "lon":  -96.762008,
+                                                                   "fecha":  "2022-09-08T17:30:47",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.320422,
+                                                                   "lon":  -96.492136,
+                                                                   "fecha":  "2021-07-09T19:37:56",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.459167,
+                                                                   "lon":  -96.230833,
+                                                                   "fecha":  "2021-11-01T13:33:58",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.180659,
+                                                                   "lon":  -96.77165,
+                                                                   "fecha":  "2020-04-09T19:25:02Z",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.896546,
+                                                                   "lon":  -96.972777,
+                                                                   "fecha":  "2020-08-02T12:40",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.068054,
+                                                                   "lon":  -96.652496,
+                                                                   "fecha":  "2018-05-12T00:00",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.908664,
+                                                                   "lon":  -96.969947,
+                                                                   "fecha":  "2018-08-09T15:48",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.913663,
+                                                                   "lon":  -96.94139,
+                                                                   "fecha":  "2007-02-02",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.824111,
+                                                                   "lon":  -96.959917,
+                                                                   "fecha":  "2007-06-28",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.825333,
+                                                                   "lon":  -96.966694,
+                                                                   "fecha":  "2007-06-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.839861,
+                                                                   "lon":  -96.974639,
+                                                                   "fecha":  "2007-06-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.861583,
+                                                                   "lon":  -96.982389,
+                                                                   "fecha":  "2007-06-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.721083,
+                                                                   "lon":  -96.903167,
+                                                                   "fecha":  "2007-07-12",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.795528,
+                                                                   "lon":  -96.933,
+                                                                   "fecha":  "2007-07-11",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.791083,
+                                                                   "lon":  -96.942611,
+                                                                   "fecha":  "2007-07-11",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.956778,
+                                                                   "lon":  -96.974306,
+                                                                   "fecha":  "2007-08-11",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.92539,
+                                                                   "lon":  -96.99539,
+                                                                   "fecha":  "2006-03-29",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.93917,
+                                                                   "lon":  -96.92297,
+                                                                   "fecha":  "2006-06-09",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.90964,
+                                                                   "lon":  -96.95081,
+                                                                   "fecha":  "2006-06-08",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.91844,
+                                                                   "lon":  -96.956,
+                                                                   "fecha":  "2006-06-20",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.686278,
+                                                                   "lon":  -96.934556,
+                                                                   "fecha":  "2006-07-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.728,
+                                                                   "lon":  -96.935111,
+                                                                   "fecha":  "2006-07-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.722639,
+                                                                   "lon":  -96.905639,
+                                                                   "fecha":  "2006-07-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.729778,
+                                                                   "lon":  -96.988694,
+                                                                   "fecha":  "2006-09-12",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.75,
+                                                                   "lon":  -96.939639,
+                                                                   "fecha":  "2005-04-15",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.75,
+                                                                   "lon":  -96.939639,
+                                                                   "fecha":  "2005-04-15",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.8215,
+                                                                   "lon":  -96.941222,
+                                                                   "fecha":  "2005-07-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.867778,
+                                                                   "lon":  -96.023889,
+                                                                   "fecha":  "2004-06-28",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.740556,
+                                                                   "lon":  -96.985556,
+                                                                   "fecha":  "2004-06-29",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.923333,
+                                                                   "lon":  -96.952778,
+                                                                   "fecha":  "2003-04-23",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2003-06-13",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2003-06-13",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2003-06-13",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2003-06-13",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.893333,
+                                                                   "lon":  -96.998889,
+                                                                   "fecha":  "2003-11-02",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.809444,
+                                                                   "lon":  -96.989444,
+                                                                   "fecha":  "2003-11-02",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.714167,
+                                                                   "lon":  -96.951111,
+                                                                   "fecha":  "2002-04-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.71417,
+                                                                   "lon":  -96.95111,
+                                                                   "fecha":  "2002-04-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.696444,
+                                                                   "lon":  -96.957222,
+                                                                   "fecha":  "2002-05-25",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.709694,
+                                                                   "lon":  -96.940472,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.717139,
+                                                                   "lon":  -96.921805,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.707917,
+                                                                   "lon":  -96.955861,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.709694,
+                                                                   "lon":  -96.940472,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.70792,
+                                                                   "lon":  -96.95586,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.70969,
+                                                                   "lon":  -96.94047,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.71714,
+                                                                   "lon":  -96.92181,
+                                                                   "fecha":  "2002-05-24",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.69644,
+                                                                   "lon":  -96.95722,
+                                                                   "fecha":  "2002-05-25",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.815278,
+                                                                   "lon":  -96.959444,
+                                                                   "fecha":  "2002-07-15",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.705028,
+                                                                   "lon":  -96.942917,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.705028,
+                                                                   "lon":  -96.942917,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.705028,
+                                                                   "lon":  -96.942917,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.698167,
+                                                                   "lon":  -96.952611,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.69817,
+                                                                   "lon":  -96.95261,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.70503,
+                                                                   "lon":  -96.94292,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.705028,
+                                                                   "lon":  -96.942917,
+                                                                   "fecha":  "2002-08-05",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.676667,
+                                                                   "lon":  -96.965278,
+                                                                   "fecha":  "2002-09-29",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.68639,
+                                                                   "lon":  -96.95083,
+                                                                   "fecha":  "2002-09-30",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.676667,
+                                                                   "lon":  -96.965278,
+                                                                   "fecha":  "2002-09-29",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2001-03-12",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.066389,
+                                                                   "lon":  -96.722222,
+                                                                   "fecha":  "2001-03-12",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.0556,
+                                                                   "lon":  -96.6722,
+                                                                   "fecha":  "1998-03-21",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.733,
+                                                                   "lon":  -96.9,
+                                                                   "fecha":  "1992-05-26",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.25,
+                                                                   "lon":  -96.03333,
+                                                                   "fecha":  "1990-06-01",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.8,
+                                                                   "lon":  -96.95,
+                                                                   "fecha":  "1987-08-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.8,
+                                                                   "lon":  -96.95,
+                                                                   "fecha":  "1987-08-18",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.817,
+                                                                   "lon":  -96.883,
+                                                                   "fecha":  "1984-05-20",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.058333,
+                                                                   "lon":  -96.125,
+                                                                   "fecha":  "1980-04-03",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.561944,
+                                                                   "lon":  -96.619722,
+                                                                   "fecha":  "1980-04-03",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.541667,
+                                                                   "lon":  -96.558333,
+                                                                   "fecha":  "1980-04-03",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.560833,
+                                                                   "lon":  -96.543333,
+                                                                   "fecha":  "1980-05-04",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.508333,
+                                                                   "lon":  -96.558333,
+                                                                   "fecha":  "1980-05-04",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.841667,
+                                                                   "lon":  -96.891667,
+                                                                   "fecha":  "1980-08-28",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.833,
+                                                                   "lon":  -96.933,
+                                                                   "fecha":  "1980-08-28",
+                                                                   "pais":  "Mexico"
+                                                               },
+                                                               {
+                                                                   "lat":  17.841667,
+                                                                   "lon":  -96.941667,
+                                                                   "fecha":  "1980-08-28",
+                                                                   "pais":  "Mexico"
+                                                               }
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Oaxaca de Juarez",
+                                          "pais":  "Mexico",
+                                          "display_name":  "Oaxaca de Juarez, Mexico",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        },
+                        {
+                            "id":  "nairobi",
+                            "nombre":  "Nairobi",
+                            "pais":  "Kenia",
+                            "lat":  -1.286,
+                            "lon":  36.817,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  17.0,
+                                                           "humedad_relativa_pct":  96,
+                                                           "precipitacion_mm":  0.10,
+                                                           "viento_kmh":  10.3,
+                                                           "hora":  "2026-11-28T02:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  19.47,
+                                          "precipitacion_total_mm":  947.6,
+                                          "radiacion_media_mj_m2_dia":  21.38,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  -1.286,
+                                                              "lon":  36.817
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  495,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  61,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  246,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  334,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  2,
+                                                "puntos":  [
+                                                               {
+                                                                   "lat":  -1.216,
+                                                                   "lon":  36.804613,
+                                                                   "fecha":  "2025-11-05T17:56:58",
+                                                                   "pais":  "Kenya"
+                                                               },
+                                                               {
+                                                                   "lat":  -1.214942,
+                                                                   "lon":  36.80677,
+                                                                   "fecha":  "2022-05-08T18:35:24",
+                                                                   "pais":  "Kenya"
+                                                               }
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Nairobi",
+                                          "pais":  "Kenia",
+                                          "display_name":  "Nairobi, Kenia",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        },
+                        {
+                            "id":  "iowa",
+                            "nombre":  "Ames, Iowa",
+                            "pais":  "United States",
+                            "lat":  42.034,
+                            "lon":  -93.62,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  5.1,
+                                                           "humedad_relativa_pct":  49,
+                                                           "precipitacion_mm":  0.00,
+                                                           "viento_kmh":  8.4,
+                                                           "hora":  "2026-11-27T17:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  11.42,
+                                          "precipitacion_total_mm":  1317.7,
+                                          "radiacion_media_mj_m2_dia":  14.81,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  42.034,
+                                                              "lon":  -93.62
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  null,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  null,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  0,
+                                                "puntos":  [
+
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Ames, Iowa",
+                                          "pais":  "United States",
+                                          "display_name":  "Ames, Iowa, United States",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        },
+                        {
+                            "id":  "sao-paulo",
+                            "nombre":  "Sao Paulo",
+                            "pais":  "Brazil",
+                            "lat":  -23.551,
+                            "lon":  -46.633,
+                            "especie":  "Plumeria rubra",
+                            "weather":  {
+                                            "actual":  {
+                                                           "temperatura_c":  18.2,
+                                                           "humedad_relativa_pct":  88,
+                                                           "precipitacion_mm":  0.00,
+                                                           "viento_kmh":  7.4,
+                                                           "hora":  "2026-11-27T20:00"
+                                                       },
+                                            "fuente":  "Open-Meteo Forecast API"
+                                        },
+                            "clima":  {
+                                          "fuente":  "Open-Meteo Historical Weather API",
+                                          "periodo":  {
+                                                          "inicio":  "2025-11-21",
+                                                          "fin":  "2026-11-20"
+                                                      },
+                                          "temperatura_media_c":  20.15,
+                                          "precipitacion_total_mm":  1921.7,
+                                          "radiacion_media_mj_m2_dia":  17.31,
+                                          "dias":  365
+                                      },
+                            "nasa":  null,
+                            "suelo":  {
+                                          "coordenadas":  {
+                                                              "lat":  -23.551,
+                                                              "lon":  -46.633
+                                                          },
+                                          "fuente":  "ISRIC SoilGrids v2.0",
+                                          "profundidad":  "0-5 cm",
+                                          "propiedades":  {
+                                                              "clay":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "phh2o":  {
+                                                                            "valor":  null,
+                                                                            "unidad":  "pH*10"
+                                                                        },
+                                                              "sand":  {
+                                                                           "valor":  null,
+                                                                           "unidad":  "g/kg"
+                                                                       },
+                                                              "soc":  {
+                                                                          "valor":  null,
+                                                                          "unidad":  "dg/kg"
+                                                                      }
+                                                          },
+                                          "atribucion":  "ISRIC SoilGrids"
+                                      },
+                            "ocurrencias":  {
+                                                "fuente":  "GBIF Occurrence API",
+                                                "nombre_consultado":  "Plumeria rubra",
+                                                "nombre_aceptado":  "Plumeria rubra L.",
+                                                "taxonKey":  3169674,
+                                                "radio_grados":  0.5,
+                                                "total":  18,
+                                                "puntos":  [
+                                                               {
+                                                                   "lat":  -23.564714,
+                                                                   "lon":  -46.849221,
+                                                                   "fecha":  "2026-01-26T09:24:52",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.572325,
+                                                                   "lon":  -46.508903,
+                                                                   "fecha":  "2026-02-07T13:33:19",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.543742,
+                                                                   "lon":  -46.313022,
+                                                                   "fecha":  "2026-04-27T18:04:02",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.656754,
+                                                                   "lon":  -46.70173,
+                                                                   "fecha":  "2026-06-13T10:41:09",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.552003,
+                                                                   "lon":  -46.56,
+                                                                   "fecha":  "2026-10-20T14:40:24",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.56447,
+                                                                   "lon":  -46.657138,
+                                                                   "fecha":  "2025-11-10T16:28:32",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.67763,
+                                                                   "lon":  -46.564178,
+                                                                   "fecha":  "2024-03-12T15:19:33",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.540234,
+                                                                   "lon":  -46.576032,
+                                                                   "fecha":  "2023-03-04T12:00:10",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.649929,
+                                                                   "lon":  -46.620149,
+                                                                   "fecha":  "2023-12-22T10:41",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.495176,
+                                                                   "lon":  -46.519442,
+                                                                   "fecha":  "2022-11-09T08:35",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.670882,
+                                                                   "lon":  -46.54574,
+                                                                   "fecha":  "2021-01-07T11:47:17",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.6,
+                                                                   "lon":  -46.709999,
+                                                                   "fecha":  "2021-05-02T14:47:20",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.583921,
+                                                                   "lon":  -46.640479,
+                                                                   "fecha":  "2019-10-23T08:38",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.584401,
+                                                                   "lon":  -46.659622,
+                                                                   "fecha":  "2019-12-21T10:21",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.55,
+                                                                   "lon":  -46.716667,
+                                                                   "fecha":  "2002-12-18",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.33,
+                                                                   "lon":  -46.43,
+                                                                   "fecha":  "2002-12-18",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.5441637,
+                                                                   "lon":  -46.6304064,
+                                                                   "fecha":  "1987-11-17",
+                                                                   "pais":  "Brazil"
+                                                               },
+                                                               {
+                                                                   "lat":  -23.540278,
+                                                                   "lon":  -46.63,
+                                                                   "fecha":  null,
+                                                                   "pais":  "Brazil"
+                                                               }
+                                                           ],
+                                                "limite_mostrado":  100
+                                            },
+                            "lugar":  {
+                                          "nombre":  "Sao Paulo",
+                                          "pais":  "Brazil",
+                                          "display_name":  "Sao Paulo, Brazil",
+                                          "atribucion":  "Ubicacion de referencia; coordenadas consultadas en las fuentes indicadas."
+                                      },
+                            "errores_al_generar":  [
+
+                                                   ]
+                        }
+                    ]
+}

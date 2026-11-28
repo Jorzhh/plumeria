@@ -1,0 +1,36 @@
+name: Release del Proyecto Final
+
+on:
+  push:
+    tags:
+      - 'proyecto-final-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Proyecto Final
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Proyecto Final/package-lock.json
+      - run: npm ci
+      - run: npm run package:itch
+      - name: Attach build ZIP to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "JSON.parse(require('fs').readFileSync('package.json')).version")
+          archive="release/observatorio-global-cultivos-v${version}.zip"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$archive" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$archive" --generate-notes --title "Observatorio Global de Cultivos $GITHUB_REF_NAME"
+          fi

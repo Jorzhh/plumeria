@@ -1,0 +1,26 @@
+# Dependencias PHP y JavaScript
+api/vendor/
+api/composer.phar
+node_modules/
+
+# Entornos y secretos locales
+.env
+.env.production
+.env.*.local
+api/.env
+api/config.local.php
+
+# Builds y paquetes generados
+/dist/
+/build/
+/release/*.zip
+
+# Capturas heredadas de la Práctica 05 (no documentan la versión final P06)
+/captura*.png
+/reporte_simulacion.pdf
+/capture.mjs
+
+# Editor y temporales
+.vscode/
+.idea/
+*.log
